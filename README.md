@@ -112,7 +112,7 @@ AI Engineer with **4+ years** of hands-on experience developing, deploying, and 
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=theostath&show_icons=true&theme=tokyonight&hide_border=true&hide=stars&hide_rank=true" alt="GitHub stats" height="160" />
+  <img src="https://github-stats-extended.vercel.app/api?username=theostath&show_icons=true&theme=tokyonight&hide_border=true&hide=stars,contribs&hide_rank=true" alt="GitHub stats" height="160" />
 </p>
 
 <p align="center">
