@@ -1,6 +1,6 @@
 <h1 align="center">
   <a href="https://github.com/theostath">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Thodoris+Stathakopoulos+%F0%9F%91%8B;AI+Engineer;Agentic+%26+LLM+Systems;LLM+Evaluation;MLOps" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Thodoris+Stathakopoulos+%F0%9F%91%8B;AI+Engineer;Agentic+Engineer;LLM+Evaluation+%26+Observability;Computer+Vision+Engineer" alt="Typing SVG" />
   </a>
 </h1>
 
